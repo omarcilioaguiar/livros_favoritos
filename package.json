@@ -1,0 +1,18 @@
+{
+  "name": "projeto-livros-crud",
+  "version": "1.0.0",
+  "description": "CRUD de livros favoritos com Node.js e JSON",
+  "main": "teste.js",
+  "scripts": {
+    "start": "node teste.js",
+    "dev": "node teste.js"
+  },
+  "keywords": [
+    "crud",
+    "livros",
+    "api",
+    "json"
+  ],
+  "author": "",
+  "license": "MIT"
+}
